@@ -1,0 +1,18 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Maven build output
+**/target/
+
+# IntelliJ artifacts output (keep any intentionally versioned runtime files tracked)
+/out/*/
+!/out/artifacts/
+/out/artifacts/*/
+!/out/artifacts/devlop_spring_mvc_Web_exploded/
+/out/artifacts/devlop_spring_mvc_Web_exploded/**
+
+# Logs and OS metadata
+*.log
+.DS_Store
+Thumbs.db
